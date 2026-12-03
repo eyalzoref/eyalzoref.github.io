@@ -6,16 +6,30 @@ subtitle: Here's a brief of my story
 
 ### My story
 
-Experienced technology leader with a proven track record of introducing innovative concepts and transforming them into scale-able products. 
+I build engineering organizations, technology platforms, and products that turn complex challenges into business value.
 
-Have served as a R&D Manager that always look for ways to innovate, while adopting cutting-edge technologies and reducing the time to market and keeping on agile work processes. 
 
-A technology lover, that likes to learn, innovate, and evolve.
+With over 20 years of experience in software engineering and R&D leadership, I combine strategic thinking, hands-on technical expertise, and an entrepreneurial mindset.
 
-Always put focus on improving the work processes and remove bottlenecks to increase performance over time. 
 
-Push to designing a scale-able, easy to update product, while keep tracking on the product KPIs to ensure achievement of the product goals.
+Throughout my career, including leadership roles at Philips, eBay, Amdocs, ironSource, and AVG, I have built teams from the ground up, led multidisciplinary engineering organizations, and driven technology initiatives across global environments.
 
-A public speaker, involved in technological meetups and conferences. 
 
-Have a rich experience as an executor with a proven record of success and innovation across the years.
+My key areas of expertise include:
+
+• Engineering leadership and organizational growth
+• Software architecture and scalable platforms
+• AI agents, LLMs, and intelligent automation
+• Cloud-native technologies and distributed systems
+• Engineering productivity and developer experience
+• Product innovation and zero-to-one execution
+
+I believe great engineering leadership goes beyond managing delivery. It requires understanding technology deeply, connecting engineering decisions to business outcomes, and creating an environment where people can innovate, grow, and take ownership.
+
+
+Beyond my professional roles, I actively explore emerging technologies, build experimental solutions, and share insights on AI, software architecture, automation, and engineering leadership.
+
+I'm particularly interested in how AI-native engineering, agentic systems, and intelligent automation are reshaping the way organizations build software and create value.
+
+
+*Build great teams. Solve meaningful problems. Turn ideas into impact.*
